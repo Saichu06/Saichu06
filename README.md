@@ -1,7 +1,7 @@
 <!-- ═══════════ MODULE: header ═══════════ -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:238636&height=200&section=header&text=%3CSaicharan%20%2F%3E&fontSize=54&fontColor=E6EDF3&fontAlignY=36&desc=Software%20Developer%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18&descColor=E6EDF3" alt="Saicharan, Software Developer and Full Stack Developer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:238636&height=260&section=header&animation=fadeIn&text=%3CSaicharan%20%2F%3E&fontSize=54&fontColor=E6EDF3&fontAlignY=36&desc=Software%20Developer%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18&descColor=E6EDF3" alt="Saicharan, Software Developer and Full Stack Developer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=3FB950&center=true&vCenter=true&width=720&lines=%24+whoami;%3E+Full+Stack+Developer;%24+cat+stack.txt;%3E+React+%7C+TypeScript+%7C+Spring+Boot+%7C+Node.js;%24+git+commit+-m+%22ship+it%22" alt="Terminal typing animation" />
 
@@ -25,9 +25,30 @@ export const developer = {
   education: "B.Tech CSE (Core), SRM Institute of Science and Technology",
   since:     2024,
   cgpa:      9.46,
+  repos:     "75 public and counting",
   focus:     ["Enterprise platforms", "Multi-tenant RBAC", "AI-powered apps"],
 } as const;
 ```
+
+```mermaid
+flowchart LR
+    UI["🖥️ React / Angular<br/>TypeScript + Tailwind"] --> API["⚙️ Spring Boot / Node.js<br/>ASP.NET Core"]
+    API --> AUTH["🔐 RBAC / JWT / Entra ID"]
+    API --> DB[("🗄️ PostgreSQL / MySQL<br/>MongoDB")]
+    API --> AI["🤖 Gemini API"]
+    API --> OPS["☁️ Azure / IIS<br/>Windows Server"]
+```
+
+<!-- ═══════════ MODULE: highlights ═══════════ -->
+## `npm run highlights`
+
+<div align="center">
+
+| 📊 8.27M+ | 🧱 55 tables | 🔗 144 | 💼 5 | 🎓 9.46 |
+|:---:|:---:|:---:|:---:|:---:|
+| telematics records analysed | designed for Tech360 | foreign-key relationships | industry and research roles | CGPA out of 10 |
+
+</div>
 
 <!-- ═══════════ MODULE: stack ═══════════ -->
 ## `package.json`
@@ -71,6 +92,15 @@ export const developer = {
     Client web apps in React, Angular, PHP and SQL; production fixes
 ```
 
+```mermaid
+timeline
+    title Career commits
+    May 2025 : ImagiNet Ventures
+    Dec 2025 : 5G Group of Companies
+    May 2026 : Apollo Tyres research
+    Jun 2026 : EC International : Pinnsoft Consultancy
+```
+
 <!-- ═══════════ MODULE: projects ═══════════ -->
 ## `src/projects/`
 
@@ -92,11 +122,49 @@ export const developer = {
 - Food logging, calorie and macro tracking, and progress dashboards
 - Gemini-based nutrition estimates and conversational dietary guidance
 
-### 📦 [LearnMate](https://github.com/Saichu06/WIP---Work-In-Progress)
+### 📦 [LearnMate](https://github.com/Saichu06/LearnMate)
 **AI-powered YouTube learning companion (Chrome extension)**
 `React` `TypeScript` `Java` `Spring Boot` `Gemini API`
 - Turns educational videos into structured notes across 9 learning categories
 - Searchable IndexedDB library and PDF export with clickable timestamps
+
+<details>
+<summary><b>🏗️ Enterprise and backend</b></summary>
+
+| Repository | What it does | Stack |
+|---|---|---|
+| [CoreForge](https://github.com/Saichu06/CoreForge) | Enterprise framework with RBAC, workflows, auditing and Entra ID | ASP.NET Core, PostgreSQL, Azure |
+| [Projecto](https://github.com/Saichu06/Projecto-) | Project and task manager with web and mobile apps on one backend | React, React Native, Express, Prisma |
+| [WIP](https://github.com/Saichu06/WIP---Work-In-Progress) | Project operating system for planning, sprints and docs | TypeScript, React |
+| [PL Zone](https://github.com/Saichu06/pl-zone) | Premier League data REST API | Spring Boot, PostgreSQL |
+| [Bookly](https://github.com/Saichu06/Bookly) | Full-stack book store management | MongoDB, Express, React, Node.js |
+
+</details>
+
+<details>
+<summary><b>🧠 Data, ML and simulation</b></summary>
+
+| Repository | What it does | Stack |
+|---|---|---|
+| [RAC-OMK](https://github.com/Saichu06/RAC-OMK) | Predictive maintenance for railway compressor units | Python, ML |
+| [Satellite Image Analysis](https://github.com/Saichu06/Multi-Year-Satellite-Image-Analysis-GEE) | Water and vegetation change detection, 2021 to 2025 | Python, Google Earth Engine |
+| [ARCIO](https://github.com/Saichu06/Arcio) | Browser-based virtual IoT laboratory | HTML, JavaScript |
+| [eLogic](https://github.com/Saichu06/eLogic-SRM) | Digital logic simulator for SRMIST labs | HTML, JavaScript |
+| [Responza AI](https://github.com/Saichu06/Responza_AI_v2) | Disaster management platform (Computex Hackathon) | React, Python |
+
+</details>
+
+<details>
+<summary><b>🧮 DSA and practice</b></summary>
+
+| Repository | What it does |
+|---|---|
+| [GoDSA](https://github.com/Saichu06/GoDSA) | Tracker for 200 placement-focused DSA questions |
+| [DSA-Repo](https://github.com/Saichu06/DSA-Repo) | Key data structure problems solved in Java |
+| [NQT Tracker](https://github.com/Saichu06/NQT_Tracker-) | TCS NQT question tracker with notes and saved code |
+| [ezLearnC](https://github.com/Saichu06/ezLearnC) | C programming practice platform |
+
+</details>
 
 <!-- ═══════════ MODULE: achievements ═══════════ -->
 ## `tests/achievements.spec`
@@ -110,6 +178,15 @@ export const developer = {
 4 passing
 ```
 
+<!-- ═══════════ MODULE: leetcode ═══════════ -->
+## `solve(problem)`
+
+<div align="center">
+
+<a href="https://leetcode.com/u/saichu_06/"><img src="https://leetcard.jacoblin.cool/saichu_06?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" /></a>
+
+</div>
+
 <!-- ═══════════ MODULE: stats ═══════════ -->
 ## `console.stats()`
 
@@ -120,6 +197,10 @@ export const developer = {
 
 <img src="https://streak-stats.demolab.com?user=Saichu06&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
 
+</div>
+
+<div align="center">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Saichu06&theme=github-compact&hide_border=true" alt="Contribution activity graph" />
 </div>
 
 <!-- ═══════════ MODULE: footer ═══════════ -->
